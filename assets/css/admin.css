@@ -1,0 +1,341 @@
+/*
+ * PulseCart Marketing Automator — admin styles. Loaded on the plugin's own screens only.
+ *
+ * Design language: "Signal". The brand mark is an ECG trace running through a
+ * cart, so the pulse line is the recurring graphic device — it draws itself in
+ * the header mark, tints the stat tiles, and flatlines in empty states.
+ *
+ * Colour is deliberately rationed. wp-admin is a pale, busy chrome; a saturated
+ * gradient banner on every screen fights it. The full brand gradient appears in
+ * exactly three places (the header hairline, the brand mark, the primary CTA),
+ * everything else is ink on white with tinted accents.
+ */
+
+.pulsecart-wrap{
+	/* Brand */
+	--pca-primary:#5B5BF7;
+	--pca-primary-dark:#3F3FD9;
+	--pca-accent:#FF7A59;
+	--pca-gradient:linear-gradient(115deg,#5B5BF7 0%,#8B5CF6 45%,#FF7A59 100%);
+
+	/* Tones */
+	--pca-success:#16A34A;
+	--pca-warning:#D97706;
+	--pca-danger:#DC2626;
+	--pca-info:#0284C7;
+
+	/* Neutrals */
+	--pca-ink:#0F172A;
+	--pca-ink-soft:#334155;
+	--pca-muted:#64748B;
+	--pca-line:#E4E8EF;
+	--pca-line-soft:#EEF1F6;
+	--pca-surface:#FFFFFF;
+	--pca-bg:#F7F8FB;
+
+	/* Elevation & shape */
+	--pca-radius:14px;
+	--pca-radius-sm:10px;
+	--pca-shadow:0 1px 2px rgba(15,23,42,.04),0 10px 28px -16px rgba(15,23,42,.18);
+	--pca-shadow-lift:0 1px 2px rgba(15,23,42,.05),0 16px 34px -18px rgba(15,23,42,.28);
+	--pca-ring:0 0 0 3px rgba(91,91,247,.18);
+
+	--pca-mono:"SF Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+
+	font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+	color:var(--pca-ink);
+	max-width:1240px;
+	margin-right:20px;
+}
+.pulsecart-wrap *{box-sizing:border-box;}
+.pulsecart-wrap h1,.pulsecart-wrap h2,.pulsecart-wrap h3{color:var(--pca-ink);font-weight:650;}
+.pulsecart-wrap a{color:var(--pca-primary);text-decoration:none;}
+.pulsecart-wrap a:hover{color:var(--pca-primary-dark);}
+.pulsecart-wrap :focus-visible{outline:2px solid var(--pca-primary);outline-offset:2px;}
+
+/* wp-admin injects .notice elements before this marker, so admin notices land
+   above our header instead of being spliced into the middle of the layout. */
+.pulsecart-wrap .wp-header-end{margin:0;border:0;height:0;visibility:hidden;}
+
+/* ── Header ───────────────────────────────────────────────────────────────── */
+.pulsecart-header{
+	position:relative;overflow:hidden;
+	display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;
+	background:
+		radial-gradient(120% 180% at 100% 0%,rgba(255,122,89,.07) 0%,rgba(255,122,89,0) 55%),
+		radial-gradient(120% 180% at 0% 0%,rgba(91,91,247,.08) 0%,rgba(91,91,247,0) 55%),
+		var(--pca-surface);
+	border:1px solid var(--pca-line);
+	border-radius:var(--pca-radius);
+	padding:20px 24px;margin:16px 0 0;
+	box-shadow:var(--pca-shadow);
+}
+/* The one gradient hairline — reads as a signal running across the top. */
+.pulsecart-header::before{
+	content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--pca-gradient);
+}
+.pulsecart-brand{display:flex;align-items:center;gap:15px;min-width:0;}
+.pulsecart-header-title{font-size:20px;font-weight:680;line-height:1.25;letter-spacing:-.01em;}
+.pulsecart-tagline{margin:3px 0 0;color:var(--pca-muted);font-size:13px;}
+
+/* Brand mark: gradient tile with the pulse trace. */
+.pulsecart-brand-mark{
+	position:relative;flex:none;width:44px;height:44px;border-radius:12px;
+	background:var(--pca-gradient);
+	box-shadow:0 4px 14px -4px rgba(91,91,247,.55);
+	display:grid;place-items:center;
+}
+.pulsecart-brand-mark svg{width:30px;height:30px;display:block;}
+
+
+/* ── Tabs ─────────────────────────────────────────────────────────────────── */
+.pulsecart-tabs{
+	display:flex;gap:2px;margin:20px 0 22px;
+	border-bottom:1px solid var(--pca-line);
+	overflow-x:auto;scrollbar-width:thin;
+}
+.pulsecart-tab{
+	position:relative;flex:none;
+	padding:11px 14px 13px;color:var(--pca-muted);
+	font-size:13px;font-weight:550;white-space:nowrap;
+	transition:color .15s ease;
+}
+.pulsecart-tab::after{
+	content:"";position:absolute;left:10px;right:10px;bottom:-1px;height:2px;border-radius:2px;
+	background:var(--pca-gradient);transform:scaleX(0);transform-origin:center;
+	transition:transform .2s cubic-bezier(.4,0,.2,1);
+}
+.pulsecart-tab:hover{color:var(--pca-ink);}
+.pulsecart-tab:hover::after{transform:scaleX(.4);}
+.pulsecart-tab.is-active{color:var(--pca-ink);font-weight:640;}
+.pulsecart-tab.is-active::after{transform:scaleX(1);}
+
+/* ── Cards & grid ─────────────────────────────────────────────────────────── */
+.pulsecart-main{margin-top:2px;}
+.pulsecart-card{
+	position:relative;
+	background:var(--pca-surface);border:1px solid var(--pca-line);
+	border-radius:var(--pca-radius);padding:22px 24px;
+	box-shadow:var(--pca-shadow);
+}
+.pulsecart-card h2{margin:0 0 6px;font-size:16px;letter-spacing:-.005em;}
+.pulsecart-card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:16px;flex-wrap:wrap;}
+.pulsecart-card-accent::before{
+	content:"";position:absolute;inset:0 0 auto 0;height:3px;
+	border-radius:var(--pca-radius) var(--pca-radius) 0 0;
+	background:var(--pca-gradient);
+}
+.pulsecart-card-accent{padding-top:25px;}
+.pulsecart-grid{display:grid;gap:16px;}
+.pulsecart-grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+.pulsecart-grid-3{grid-template-columns:repeat(auto-fit,minmax(230px,1fr));}
+.pulsecart-grid-4{grid-template-columns:repeat(auto-fit,minmax(210px,1fr));}
+.pulsecart-mt-24{margin-top:20px;}
+
+/* ── Stat tiles ───────────────────────────────────────────────────────────── */
+.pulsecart-stat{
+	position:relative;overflow:hidden;
+	background:var(--pca-surface);border:1px solid var(--pca-line);
+	border-radius:var(--pca-radius);padding:18px 20px 20px;
+	box-shadow:var(--pca-shadow);
+	transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+	--tone:var(--pca-primary);
+}
+/* Tone wash bleeding out of the top-right corner. */
+.pulsecart-stat::before{
+	content:"";position:absolute;top:-52%;right:-14%;width:132px;height:132px;border-radius:50%;
+	background:radial-gradient(circle,color-mix(in srgb,var(--tone) 13%,transparent) 0%,transparent 70%);
+	pointer-events:none;
+}
+.pulsecart-stat:hover{transform:translateY(-2px);box-shadow:var(--pca-shadow-lift);border-color:color-mix(in srgb,var(--tone) 34%,var(--pca-line));}
+.pulsecart-stat-info{--tone:var(--pca-info);}
+.pulsecart-stat-success{--tone:var(--pca-success);}
+.pulsecart-stat-warning{--tone:var(--pca-warning);}
+.pulsecart-stat-primary{--tone:var(--pca-primary);}
+.pulsecart-stat-label{
+	position:relative;z-index:1;
+	font-size:11px;color:var(--pca-muted);font-weight:660;
+	text-transform:uppercase;letter-spacing:.7px;
+}
+.pulsecart-stat-value{
+	position:relative;z-index:1;
+	font-variant-numeric:tabular-nums;
+	font-size:31px;font-weight:660;margin-top:8px;line-height:1.05;
+	letter-spacing:-.025em;color:var(--pca-ink);
+}
+/* Small tone dot, top-right — the tile's "signal light". */
+.pulsecart-stat-dot{
+	position:absolute;top:18px;right:20px;z-index:1;
+	width:8px;height:8px;border-radius:50%;background:var(--tone);
+	box-shadow:0 0 0 4px color-mix(in srgb,var(--tone) 14%,transparent);
+}
+
+/* ── Tables ───────────────────────────────────────────────────────────────── */
+.pulsecart-table{width:100%;border-collapse:separate;border-spacing:0;background:var(--pca-surface);}
+.pulsecart-table thead th{
+	background:var(--pca-bg);text-align:left;padding:10px 14px;font-size:11px;
+	color:var(--pca-muted);font-weight:660;text-transform:uppercase;letter-spacing:.6px;
+	border-top:1px solid var(--pca-line);border-bottom:1px solid var(--pca-line);
+}
+.pulsecart-table thead th:first-child{border-left:1px solid var(--pca-line);border-radius:var(--pca-radius-sm) 0 0 0;}
+.pulsecart-table thead th:last-child{border-right:1px solid var(--pca-line);border-radius:0 var(--pca-radius-sm) 0 0;}
+.pulsecart-table tbody td{
+	padding:13px 14px;border-bottom:1px solid var(--pca-line-soft);
+	font-size:13.5px;vertical-align:middle;color:var(--pca-ink-soft);
+}
+.pulsecart-table tbody td:first-child{border-left:1px solid var(--pca-line);}
+.pulsecart-table tbody td:last-child{border-right:1px solid var(--pca-line);}
+.pulsecart-table tbody tr:last-child td{border-bottom:1px solid var(--pca-line);}
+.pulsecart-table tbody tr:last-child td:first-child{border-radius:0 0 0 var(--pca-radius-sm);}
+.pulsecart-table tbody tr:last-child td:last-child{border-radius:0 0 var(--pca-radius-sm) 0;}
+.pulsecart-table tbody tr{transition:background .12s ease;}
+.pulsecart-table tbody tr:hover{background:var(--pca-bg);}
+.pulsecart-table tbody td strong{color:var(--pca-ink);font-weight:620;}
+.pulsecart-table code{
+	font-family:var(--pca-mono);font-size:11.5px;
+	background:var(--pca-bg);border:1px solid var(--pca-line-soft);
+	padding:2px 6px;border-radius:6px;color:var(--pca-muted);
+}
+.pulsecart-num{font-family:var(--pca-mono);font-variant-numeric:tabular-nums;}
+.pulsecart-col-actions{white-space:nowrap;text-align:right;}
+.pulsecart-col-actions form{display:inline;}
+.pulsecart-col-actions .pulsecart-btn{margin-left:4px;}
+
+/* ── Pills ────────────────────────────────────────────────────────────────── */
+.pulsecart-pill{
+	display:inline-flex;align-items:center;gap:6px;
+	padding:4px 10px 4px 8px;border-radius:999px;font-size:11px;
+	font-weight:640;letter-spacing:.2px;
+	background:var(--pca-bg);color:var(--pca-muted);
+	border:1px solid var(--pca-line);
+}
+.pulsecart-pill::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.85;}
+.pulsecart-pill-success{background:rgba(22,163,74,.09);color:#15803D;border-color:rgba(22,163,74,.22);}
+.pulsecart-pill-info{background:rgba(2,132,199,.09);color:#0369A1;border-color:rgba(2,132,199,.22);}
+.pulsecart-pill-warning{background:rgba(217,119,6,.10);color:#B45309;border-color:rgba(217,119,6,.24);}
+.pulsecart-pill-error{background:rgba(220,38,38,.09);color:#B91C1C;border-color:rgba(220,38,38,.22);}
+.pulsecart-pill-muted{background:var(--pca-bg);color:var(--pca-muted);}
+
+/* ── Buttons ──────────────────────────────────────────────────────────────── */
+.pulsecart-btn{
+	display:inline-block;padding:8px 14px;border-radius:var(--pca-radius-sm);
+	font-family:inherit;font-size:13px;font-weight:600;
+	background:var(--pca-surface);color:var(--pca-ink);border:1px solid var(--pca-line);
+	cursor:pointer;line-height:1.35;text-align:center;
+	box-shadow:0 1px 2px rgba(15,23,42,.04);
+	transition:background .15s ease,border-color .15s ease,transform .1s ease,box-shadow .15s ease;
+}
+.pulsecart-btn:hover{background:var(--pca-bg);border-color:#CBD3E0;color:var(--pca-ink);}
+.pulsecart-btn:active{transform:translateY(1px);}
+.pulsecart-btn-primary{
+	background:var(--pca-gradient);color:#fff!important;border-color:transparent;
+	box-shadow:0 6px 16px -8px rgba(91,91,247,.75);
+}
+.pulsecart-btn-primary:hover{background:var(--pca-gradient);filter:saturate(1.1) brightness(1.03);border-color:transparent;box-shadow:0 10px 22px -10px rgba(91,91,247,.8);}
+.pulsecart-btn-danger{background:var(--pca-surface);color:var(--pca-danger);border-color:#F3C9C9;}
+.pulsecart-btn-danger:hover{background:#FEF4F4;border-color:#E9A8A8;color:#B91C1C;}
+.pulsecart-btn-sm{padding:5px 10px;font-size:12px;}
+.pulsecart-btn.is-disabled{opacity:.45;pointer-events:none;}
+
+/* ── Forms ────────────────────────────────────────────────────────────────── */
+.pulsecart-form{display:flex;flex-direction:column;gap:18px;}
+.pulsecart-field{display:flex;flex-direction:column;gap:6px;}
+.pulsecart-field label{font-size:12.5px;color:var(--pca-ink-soft);font-weight:620;}
+.pulsecart-field input[type=text],
+.pulsecart-field input[type=email],
+.pulsecart-field input[type=number],
+.pulsecart-field select,
+.pulsecart-field textarea,
+.pulsecart-inline-form select{
+	width:100%;padding:9px 12px;border:1px solid var(--pca-line);
+	border-radius:var(--pca-radius-sm);font-size:13.5px;font-family:inherit;
+	background:var(--pca-surface);color:var(--pca-ink);
+	box-shadow:none;min-height:auto;line-height:1.4;
+	transition:border-color .15s ease,box-shadow .15s ease;
+}
+.pulsecart-field textarea{font-family:var(--pca-mono);font-size:12.5px;line-height:1.6;resize:vertical;}
+.pulsecart-field select,.pulsecart-inline-form select{
+	-webkit-appearance:none;appearance:none;padding-right:34px;
+	background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'><path d='M6 8l4 4 4-4' fill='none' stroke='%2364748B' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+	background-repeat:no-repeat;background-position:right 10px center;background-size:16px;
+}
+.pulsecart-field input:focus,
+.pulsecart-field select:focus,
+.pulsecart-field textarea:focus,
+.pulsecart-inline-form select:focus{
+	outline:none;border-color:var(--pca-primary);box-shadow:var(--pca-ring);
+}
+.pulsecart-field-row{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));}
+.pulsecart-help{font-size:12px;color:var(--pca-muted);margin:0;}
+.pulsecart-help code{font-family:var(--pca-mono);font-size:11.5px;background:var(--pca-bg);padding:1px 5px;border-radius:5px;}
+.pulsecart-checkbox{display:flex;align-items:center;gap:9px;font-size:13.5px;color:var(--pca-ink-soft);font-weight:500;cursor:pointer;}
+.pulsecart-checkbox input[type=checkbox]{margin:0;}
+.pulsecart-form-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+
+/* ── Empty states ─────────────────────────────────────────────────────────── */
+.pulsecart-empty{
+	padding:44px 24px;text-align:center;color:var(--pca-muted);
+	border:1px dashed var(--pca-line);border-radius:var(--pca-radius);
+	background:var(--pca-bg);
+}
+.pulsecart-empty p{margin:0;font-size:13.5px;}
+/* A flat trace fading out at both ends — "monitoring, nothing yet". */
+.pulsecart-empty::before{
+	content:"";display:block;width:180px;height:22px;margin:0 auto 16px;
+	background:linear-gradient(90deg,transparent 0%,var(--pca-muted) 22%,var(--pca-muted) 78%,transparent 100%);
+	opacity:.45;
+	-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 22'><path d='M2 11 L84 11 L90 7 L96 15 L102 11 L178 11' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat center/contain;
+	mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 22'><path d='M2 11 L84 11 L90 7 L96 15 L102 11 L178 11' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat center/contain;
+}
+
+/* ── Misc ─────────────────────────────────────────────────────────────────── */
+.pulsecart-muted{color:var(--pca-muted);margin:0;font-size:13px;line-height:1.55;}
+.pulsecart-inline-form{display:flex;gap:8px;align-items:center;}
+.pulsecart-inline-form select{width:auto;min-width:140px;}
+.pulsecart-steps{margin:10px 0 16px;padding:0;list-style:none;counter-reset:pulsecart-step;}
+.pulsecart-steps li{
+	position:relative;padding-left:32px;margin-bottom:10px;
+	font-size:13.5px;color:var(--pca-ink-soft);line-height:1.5;counter-increment:pulsecart-step;
+}
+.pulsecart-steps li::before{
+	content:counter(pulsecart-step);position:absolute;left:0;top:-1px;
+	width:22px;height:22px;border-radius:50%;
+	background:color-mix(in srgb,var(--pca-primary) 10%,transparent);
+	color:var(--pca-primary);font-size:11px;font-weight:700;
+	display:grid;place-items:center;
+}
+
+.pulsecart-pagination{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:18px;}
+.pulsecart-pagination-count{font-size:12.5px;color:var(--pca-muted);font-variant-numeric:tabular-nums;}
+
+/* ── Small pieces ─────────────────────────────────────────────────────────── */
+.pulsecart-wrap [hidden]{display:none!important;}
+.pulsecart-row-form{display:inline;}
+.pulsecart-static{margin:0;padding:8px 0;font-weight:550;}
+.pulsecart-list{margin:0 0 14px 18px;list-style:disc;}
+.pulsecart-list li{margin:0 0 6px;line-height:1.55;}
+.pulsecart-table td .pulsecart-help{margin-top:4px;}
+
+/* ── Responsive ───────────────────────────────────────────────────────────── */
+@media (max-width:782px){
+	.pulsecart-wrap{margin-right:10px;}
+	.pulsecart-header{padding:18px;gap:16px;}
+	.pulsecart-header-title{font-size:18px;}
+	.pulsecart-card{padding:18px 16px;}
+	.pulsecart-col-actions{text-align:left;}
+}
+
+/* ── Motion ───────────────────────────────────────────────────────────────── */
+@media (prefers-reduced-motion:reduce){
+	.pulsecart-wrap *,.pulsecart-wrap *::before,.pulsecart-wrap *::after{
+		animation-duration:.001ms!important;animation-iteration-count:1!important;
+		transition-duration:.001ms!important;
+	}
+}
+
+/*
+ * No prefers-color-scheme override on purpose. wp-admin renders light
+ * regardless of the OS setting, so honouring the OS here turned only this
+ * plugin's screens dark while the admin menu, admin bar and notices around
+ * them stayed white. Match the host chrome instead.
+ */

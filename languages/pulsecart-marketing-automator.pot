@@ -1,0 +1,871 @@
+# Copyright (C) 2026 Excess Pro Net LLC
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: PulseCart Marketing Automator 1.3.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pulsecart-marketing-automator\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-23T17:26:11+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: pulsecart-marketing-automator\n"
+
+#. Plugin Name of the plugin
+#: pulsecart-marketing-automator.php
+#: includes/admin/class-admin.php:89
+#: includes/class-privacy.php:35
+msgid "PulseCart Marketing Automator"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: pulsecart-marketing-automator.php
+msgid "https://excesspronet.com/pulsecart-marketing-automator-free/"
+msgstr ""
+
+#. Description of the plugin
+#: pulsecart-marketing-automator.php
+msgid "Abandoned-cart recovery for WooCommerce: tracks carts, sends reminder emails that bring the cart back on any device, and shows what was recovered."
+msgstr ""
+
+#. Author of the plugin
+#: pulsecart-marketing-automator.php
+msgid "Excess Pro Net LLC"
+msgstr ""
+
+#. Author URI of the plugin
+#: pulsecart-marketing-automator.php
+msgid "https://excesspronet.com"
+msgstr ""
+
+#: includes/admin/class-admin.php:44
+#: includes/admin/class-admin.php:63
+#: includes/admin/class-page-dashboard.php:15
+msgid "Dashboard"
+msgstr ""
+
+#: includes/admin/class-admin.php:64
+#: includes/admin/class-page-workflows.php:27
+msgid "Workflows"
+msgstr ""
+
+#: includes/admin/class-admin.php:65
+#: includes/admin/class-page-cart-recovery.php:15
+msgid "Cart Recovery"
+msgstr ""
+
+#: includes/admin/class-admin.php:66
+#: includes/admin/class-page-customers.php:15
+msgid "Customers"
+msgstr ""
+
+#: includes/admin/class-admin.php:67
+#: includes/admin/class-page-reports.php:15
+msgid "Reports"
+msgstr ""
+
+#: includes/admin/class-admin.php:68
+msgid "Logs"
+msgstr ""
+
+#: includes/admin/class-admin.php:69
+#: includes/admin/class-page-settings.php:25
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-admin.php:90
+msgid "PulseCart"
+msgstr ""
+
+#: includes/admin/class-admin.php:185
+msgid "Turn every cart into a conversation."
+msgstr ""
+
+#: includes/admin/class-admin.php:189
+msgid "PulseCart screens"
+msgstr ""
+
+#: includes/admin/class-page-about-pro.php:24
+#: includes/admin/class-page-about-pro.php:40
+#: includes/admin/class-page-about-pro.php:46
+msgid "About Pro"
+msgstr ""
+
+#: includes/admin/class-page-about-pro.php:52
+msgid "PulseCart Marketing Automator Pro"
+msgstr ""
+
+#: includes/admin/class-page-about-pro.php:53
+msgid "This plugin is a complete abandoned-cart recovery tool. PulseCart Marketing Automator Pro is a separate plugin from the same author that also sends emails after the sale:"
+msgstr ""
+
+#: includes/admin/class-page-about-pro.php:55
+msgid "Order follow-ups: an email when an order reaches the status you choose, such as processing, completed or refunded."
+msgstr ""
+
+#: includes/admin/class-page-about-pro.php:56
+msgid "Review requests: an email a set time after an order is completed."
+msgstr ""
+
+#: includes/admin/class-page-about-pro.php:58
+msgid "Pro runs on its own. When you activate it, it copies your cart reminders, carts and settings across and switches this plugin off."
+msgstr ""
+
+#: includes/admin/class-page-about-pro.php:60
+msgid "See PulseCart Pro"
+msgstr ""
+
+#: includes/admin/class-page-cart-recovery.php:25
+#: includes/admin/class-page-workflows.php:182
+#: includes/carts/class-cart-tracker.php:333
+#: includes/workflows/class-workflow.php:163
+msgid "Active"
+msgstr ""
+
+#: includes/admin/class-page-cart-recovery.php:30
+#: includes/carts/class-cart-tracker.php:334
+msgid "Abandoned"
+msgstr ""
+
+#: includes/admin/class-page-cart-recovery.php:35
+#: includes/carts/class-cart-tracker.php:335
+msgid "Recovered"
+msgstr ""
+
+#: includes/admin/class-page-cart-recovery.php:41
+msgid "Recent carts"
+msgstr ""
+
+#: includes/admin/class-page-cart-recovery.php:43
+msgid "No carts tracked yet. A cart appears here once a shopper with a known email address adds something to it."
+msgstr ""
+
+#: includes/admin/class-page-cart-recovery.php:47
+msgid "ID"
+msgstr ""
+
+#: includes/admin/class-page-cart-recovery.php:48
+msgid "Customer"
+msgstr ""
+
+#: includes/admin/class-page-cart-recovery.php:49
+msgid "Total"
+msgstr ""
+
+#: includes/admin/class-page-cart-recovery.php:50
+#: includes/admin/class-page-workflows.php:67
+#: includes/class-privacy.php:80
+msgid "Status"
+msgstr ""
+
+#: includes/admin/class-page-cart-recovery.php:51
+msgid "Last activity"
+msgstr ""
+
+#: includes/admin/class-page-cart-recovery.php:52
+msgid "Recovered order"
+msgstr ""
+
+#: includes/admin/class-page-customers.php:28
+msgid "Recent customers"
+msgstr ""
+
+#: includes/admin/class-page-customers.php:29
+msgid "The 25 most recently registered customers. Guests who check out without an account are not listed here."
+msgstr ""
+
+#: includes/admin/class-page-customers.php:32
+msgid "No customers yet."
+msgstr ""
+
+#: includes/admin/class-page-customers.php:36
+#: includes/admin/class-page-workflows.php:63
+#: includes/admin/class-page-workflows.php:134
+msgid "Name"
+msgstr ""
+
+#: includes/admin/class-page-customers.php:37
+#: includes/admin/class-page-customers.php:62
+msgid "Email"
+msgstr ""
+
+#: includes/admin/class-page-customers.php:38
+msgid "Registered"
+msgstr ""
+
+#: includes/admin/class-page-customers.php:55
+#: includes/admin/class-page-customers.php:63
+#: includes/class-privacy.php:95
+msgid "Unsubscribed"
+msgstr ""
+
+#: includes/admin/class-page-customers.php:56
+msgid "People who used the unsubscribe link in a PulseCart email. No workflow emails these addresses again."
+msgstr ""
+
+#: includes/admin/class-page-customers.php:58
+msgid "Nobody has unsubscribed."
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:25
+#: includes/admin/class-page-reports.php:42
+msgid "Active workflows"
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:26
+msgid "Carts active"
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:27
+msgid "Carts abandoned"
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:28
+msgid "Carts recovered"
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:34
+msgid "Queue"
+msgstr ""
+
+#. translators: %d: pending queue items
+#: includes/admin/class-page-dashboard.php:39
+#, php-format
+msgid "%d email is waiting. The queue runs every minute."
+msgid_plural "%d emails are waiting. The queue runs every minute."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-page-dashboard.php:45
+msgid "View activity logs"
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:49
+msgid "Quick start"
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:51
+msgid "Set your sender details in Settings."
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:52
+msgid "Create a workflow: write the email and choose how long to wait before it is sent."
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:53
+msgid "Activate it. Reminders go out through the queue, a few each minute."
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:56
+msgid "Create a workflow"
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:62
+msgid "Recent logs"
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:82
+msgid "No activity yet. Logs appear here once a workflow runs."
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:86
+#: includes/admin/class-page-logs.php:71
+msgid "When"
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:87
+#: includes/admin/class-page-logs.php:72
+msgid "Level"
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:88
+#: includes/admin/class-page-logs.php:73
+msgid "Source"
+msgstr ""
+
+#: includes/admin/class-page-dashboard.php:89
+#: includes/admin/class-page-logs.php:74
+msgid "Message"
+msgstr ""
+
+#: includes/admin/class-page-logs.php:15
+msgid "Logs & Activity"
+msgstr ""
+
+#: includes/admin/class-page-logs.php:19
+msgid "All"
+msgstr ""
+
+#: includes/admin/class-page-logs.php:38
+msgid "Activity logs"
+msgstr ""
+
+#. translators: %s: number of log entries
+#: includes/admin/class-page-logs.php:43
+#, php-format
+msgid "%s entry."
+msgid_plural "%s entries."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: retention period in days
+#: includes/admin/class-page-logs.php:49
+#, php-format
+msgid "Entries are kept for %d day."
+msgid_plural "Entries are kept for %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-page-logs.php:57
+msgid "Show entries of this level"
+msgstr ""
+
+#: includes/admin/class-page-logs.php:62
+msgid "Filter"
+msgstr ""
+
+#: includes/admin/class-page-logs.php:67
+msgid "No logs match this filter yet."
+msgstr ""
+
+#: includes/admin/class-page-logs.php:102
+msgid "Log pages"
+msgstr ""
+
+#: includes/admin/class-page-logs.php:104
+#: includes/admin/class-page-logs.php:106
+msgid "Newer"
+msgstr ""
+
+#. translators: 1: current page, 2: total pages
+#: includes/admin/class-page-logs.php:112
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: includes/admin/class-page-logs.php:119
+#: includes/admin/class-page-logs.php:121
+msgid "Older"
+msgstr ""
+
+#: includes/admin/class-page-reports.php:31
+msgid "Carts tracked"
+msgstr ""
+
+#: includes/admin/class-page-reports.php:36
+msgid "Recovery rate"
+msgstr ""
+
+#: includes/admin/class-page-reports.php:37
+msgid "of abandoned carts"
+msgstr ""
+
+#. translators: %d: number of days carts are kept
+#: includes/admin/class-page-reports.php:50
+#, php-format
+msgid "These numbers cover carts from the last %d day: older carts are deleted."
+msgid_plural "These numbers cover carts from the last %d days: older carts are deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-page-settings.php:32
+msgid "General settings"
+msgstr ""
+
+#: includes/admin/class-page-settings.php:39
+msgid "From name"
+msgstr ""
+
+#: includes/admin/class-page-settings.php:43
+msgid "From email"
+msgstr ""
+
+#: includes/admin/class-page-settings.php:45
+msgid "Leave empty to send from the address WordPress uses for its own emails."
+msgstr ""
+
+#: includes/admin/class-page-settings.php:51
+msgid "Abandon cart after (minutes)"
+msgstr ""
+
+#: includes/admin/class-page-settings.php:55
+msgid "Log retention (days)"
+msgstr ""
+
+#: includes/admin/class-page-settings.php:57
+msgid "Activity log entries and finished queue jobs older than this are deleted once a day."
+msgstr ""
+
+#: includes/admin/class-page-settings.php:60
+msgid "Send rate cap (per minute)"
+msgstr ""
+
+#: includes/admin/class-page-settings.php:68
+msgid "Pause sending for 15 minutes when 5 emails in a row fail (circuit breaker), so a mail outage does not use up every retry."
+msgstr ""
+
+#: includes/admin/class-page-settings.php:75
+msgid "Remove all plugin data when this plugin is deleted."
+msgstr ""
+
+#: includes/admin/class-page-settings.php:80
+msgid "Save settings"
+msgstr ""
+
+#: includes/admin/class-page-settings.php:89
+#: includes/admin/class-page-workflows.php:221
+#: includes/admin/class-page-workflows.php:260
+#: includes/admin/class-page-workflows.php:278
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: includes/admin/class-page-settings.php:114
+msgid "Settings saved."
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:21
+msgid "Workflow"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:39
+msgid "All workflows"
+msgstr ""
+
+#. translators: %d: number of active workflows
+#: includes/admin/class-page-workflows.php:44
+#, php-format
+msgid "%d active."
+msgid_plural "%d active."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-page-workflows.php:51
+msgid "+ New workflow"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:57
+msgid "No workflows yet. Create your first one to start automating."
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:64
+#: includes/admin/class-page-workflows.php:141
+msgid "Trigger"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:65
+#: includes/admin/class-page-workflows.php:142
+msgid "Action"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:66
+msgid "Delay"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:68
+msgid "Actions"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:84
+msgid "This workflow does not run: its trigger is not registered on this site."
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/admin/class-page-workflows.php:89
+#, php-format
+msgid "%d min"
+msgid_plural "%d min"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-page-workflows.php:93
+msgid "Edit"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:100
+msgid "Pause"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:100
+msgid "Activate"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:103
+msgid "Delete this workflow? This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:107
+msgid "Delete"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:127
+msgid "Edit workflow"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:127
+msgid "New workflow"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:145
+msgid "Delay (minutes)"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:160
+msgid "Email subject"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:161
+msgid "Leave empty for a subject that suits the trigger"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:162
+msgid "Leave the subject or body empty and PulseCart uses a default written for the trigger."
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:166
+msgid "Email body"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:169
+msgid "Merge tags:"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:176
+msgid "In cart reminders, {cart_url} brings back the shopper's saved cart on any device. Every email ends with an unsubscribe link, and unsubscribed addresses are never emailed again."
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:187
+msgid "Save workflow"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:188
+msgid "Cancel"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:209
+msgid "— select —"
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:252
+msgid "Workflow saved."
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:268
+msgid "Workflow deleted."
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:269
+msgid "That workflow could not be deleted."
+msgstr ""
+
+#: includes/admin/class-page-workflows.php:284
+msgid "Could not change that workflow."
+msgstr ""
+
+#: includes/carts/class-cart-tracker.php:336
+msgid "Converted"
+msgstr ""
+
+#: includes/carts/class-cart-tracker.php:337
+msgid "Emptied"
+msgstr ""
+
+#: includes/class-bootstrap.php:121
+msgid "PulseCart Marketing Automator needs WooCommerce 8.0 or later to be installed and active."
+msgstr ""
+
+#: includes/class-bootstrap.php:123
+msgid "PulseCart Marketing Automator Pro is active and does this plugin's work, so this plugin is not running. You can deactivate it."
+msgstr ""
+
+#: includes/class-bootstrap.php:125
+msgid "An earlier copy of PulseCart is still active (its folder is \"marketing-automator-woo\"). Deactivate that copy: this one then takes over with the same cart reminders, carts and settings."
+msgstr ""
+
+#: includes/class-bootstrap.php:270
+msgid "PulseCart could not copy everything from its earlier copy yet, and tries again once a day. Nothing is lost: the earlier data is still in the database tables whose names contain \"maw_\"."
+msgstr ""
+
+#. translators: %s: email
+#: includes/class-email-links.php:149
+#, php-format
+msgid "Restored the saved cart for %s from a reminder link."
+msgstr ""
+
+#. translators: %s: email
+#: includes/class-email-links.php:188
+#, php-format
+msgid "%s unsubscribed from PulseCart emails."
+msgstr ""
+
+#: includes/class-email-links.php:205
+msgid "This unsubscribe link is not valid. Please use the link from the most recent email you received."
+msgstr ""
+
+#: includes/class-email-links.php:207
+msgid "You are unsubscribed."
+msgstr ""
+
+#. translators: 1: email address, 2: store name
+#: includes/class-email-links.php:211
+#, php-format
+msgid "%1$s will not receive these emails from %2$s any more."
+msgstr ""
+
+#. translators: 1: email address, 2: store name
+#: includes/class-email-links.php:218
+#, php-format
+msgid "Stop sending these emails from %2$s to %1$s?"
+msgstr ""
+
+#: includes/class-email-links.php:221
+#: templates/emails/wrapper.php:18
+msgid "Unsubscribe"
+msgstr ""
+
+#. translators: %s: names of database tables, separated by commas.
+#: includes/class-installer.php:144
+#, php-format
+msgid "PulseCart Marketing Automator is not running yet: it could not create its database tables (%s). It tries again every hour, and at once when you deactivate and activate it. If this message stays, ask your hosting provider to let this site's database user create tables."
+msgstr ""
+
+#: includes/class-privacy.php:25
+msgid "When a shopper whose email address is known to the shop (a logged-in customer, or a guest who has given it at checkout) has products in the cart, this site stores the email address, the cart contents and the time of the last change, so that it can send a reminder if the cart is left behind."
+msgstr ""
+
+#: includes/class-privacy.php:26
+msgid "The emails are sent by this site itself. Each one has an unsubscribe link; an address that unsubscribes is kept on a list so that it is never emailed again. An activity log records which emails were sent and to which address."
+msgstr ""
+
+#. translators: 1: days carts are kept, 2: days log entries are kept
+#: includes/class-privacy.php:30
+#, php-format
+msgid "Nothing is sent to an outside service. Saved carts are deleted %1$d days after their last change. Activity log entries and finished queue entries are deleted after %2$d days (set in the plugin settings)."
+msgstr ""
+
+#: includes/class-privacy.php:45
+msgid "PulseCart carts and email preferences"
+msgstr ""
+
+#: includes/class-privacy.php:58
+msgid "PulseCart carts and email activity"
+msgstr ""
+
+#: includes/class-privacy.php:77
+msgid "PulseCart tracked carts"
+msgstr ""
+
+#: includes/class-privacy.php:81
+msgid "Cart total"
+msgstr ""
+
+#: includes/class-privacy.php:82
+msgid "Products (ID x quantity)"
+msgstr ""
+
+#: includes/class-privacy.php:83
+msgid "Last activity (UTC)"
+msgstr ""
+
+#: includes/class-privacy.php:84
+msgid "Reminder sent (UTC)"
+msgstr ""
+
+#: includes/class-privacy.php:92
+msgid "PulseCart email preferences"
+msgstr ""
+
+#: includes/class-privacy.php:95
+msgid "PulseCart emails"
+msgstr ""
+
+#: includes/class-privacy.php:171
+msgid "PulseCart kept the record that this address unsubscribed, so that it is never emailed again."
+msgstr ""
+
+#: includes/logs/class-log.php:32
+msgid "Success"
+msgstr ""
+
+#: includes/logs/class-log.php:33
+msgid "Info"
+msgstr ""
+
+#: includes/logs/class-log.php:34
+msgid "Warning"
+msgstr ""
+
+#: includes/logs/class-log.php:35
+msgid "Error"
+msgstr ""
+
+#: includes/queue/class-queue.php:57
+msgid "Sending is paused because emails kept failing. The queue will try again shortly."
+msgstr ""
+
+#. translators: %s: workflow name
+#: includes/queue/class-queue.php:124
+#, php-format
+msgid "Did not send a queued email of \"%s\": the workflow is paused."
+msgstr ""
+
+#. translators: %s: workflow name
+#: includes/queue/class-queue.php:127
+#, php-format
+msgid "Did not send a queued email of \"%s\": it was due too long ago."
+msgstr ""
+
+#. translators: 1: queue row id, 2: why the job can never succeed
+#: includes/queue/class-queue.php:147
+#, php-format
+msgid "Queue job #%1$d cannot succeed: %2$s"
+msgstr ""
+
+#. translators: 1: queue row id, 2: number of attempts
+#: includes/queue/class-queue.php:170
+#, php-format
+msgid "Giving up on queue job #%1$d after %2$d attempts."
+msgstr ""
+
+#. translators: 1: number of failed emails in a row, 2: minutes the queue is paused
+#: includes/queue/class-queue.php:219
+#, php-format
+msgid "%1$d emails in a row could not be sent, so sending is paused for %2$d minutes. Check that this site can send email."
+msgstr ""
+
+#. translators: %d: number of queue jobs abandoned after repeated stalls
+#: includes/queue/class-queue.php:248
+#, php-format
+msgid "Gave up on %d queue job that kept stalling."
+msgid_plural "Gave up on %d queue jobs that kept stalling."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of queue jobs returned to pending
+#: includes/queue/class-queue.php:258
+#, php-format
+msgid "Returned %d stalled job to the queue."
+msgid_plural "Returned %d stalled jobs to the queue."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/workflows/actions/class-action-send-email.php:19
+msgid "Send email"
+msgstr ""
+
+#: includes/workflows/actions/class-action-send-email.php:27
+msgid "No valid email address on the payload."
+msgstr ""
+
+#. translators: %s: email
+#: includes/workflows/actions/class-action-send-email.php:33
+#, php-format
+msgid "Skipped %s: this address has unsubscribed."
+msgstr ""
+
+#: includes/workflows/actions/class-action-send-email.php:43
+msgid "Deleted"
+msgstr ""
+
+#. translators: 1: email, 2: cart status, already translated, such as "Recovered"
+#: includes/workflows/actions/class-action-send-email.php:45
+#, php-format
+msgid "Skipped the reminder to %1$s: the cart is no longer abandoned (%2$s)."
+msgstr ""
+
+#: includes/workflows/actions/class-action-send-email.php:53
+msgid "The workflow's trigger is not registered."
+msgstr ""
+
+#: includes/workflows/actions/class-action-send-email.php:67
+msgctxt "used in place of the first name when it is not known, as in \"Hi there,\""
+msgid "there"
+msgstr ""
+
+#. translators: %s: email
+#: includes/workflows/actions/class-action-send-email.php:86
+#, php-format
+msgid "Sent email to %s."
+msgstr ""
+
+#. translators: %s: email
+#: includes/workflows/actions/class-action-send-email.php:88
+#, php-format
+msgid "wp_mail() returned false for %s."
+msgstr ""
+
+#. translators: 1: workflow name, 2: trigger key
+#: includes/workflows/class-workflow-engine.php:87
+#, php-format
+msgid "Queued workflow \"%1$s\" for trigger \"%2$s\"."
+msgstr ""
+
+#. translators: %s: trigger key
+#: includes/workflows/class-workflow-engine.php:100
+#, php-format
+msgid "Unknown trigger \"%s\"."
+msgstr ""
+
+#. translators: %s: action key
+#: includes/workflows/class-workflow-engine.php:108
+#, php-format
+msgid "Unknown action \"%s\"."
+msgstr ""
+
+#: includes/workflows/class-workflow.php:97
+msgid "Workflow name is required."
+msgstr ""
+
+#: includes/workflows/class-workflow.php:100
+msgid "Choose a valid trigger."
+msgstr ""
+
+#: includes/workflows/class-workflow.php:103
+msgid "Choose a valid action."
+msgstr ""
+
+#: includes/workflows/class-workflow.php:108
+msgid "That workflow no longer exists."
+msgstr ""
+
+#: includes/workflows/class-workflow.php:118
+msgid "The workflow could not be saved. Please try again."
+msgstr ""
+
+#: includes/workflows/class-workflow.php:163
+msgid "Inactive"
+msgstr ""
+
+#: includes/workflows/triggers/class-trigger-cart-abandoned.php:19
+msgid "Cart abandoned"
+msgstr ""
+
+#. translators: {site_name} is a merge tag: keep it exactly as it is.
+#: includes/workflows/triggers/class-trigger-cart-abandoned.php:49
+msgid "You left something behind at {site_name}"
+msgstr ""
+
+#. translators: {first_name}, {cart_url} and {site_name} are merge tags: keep them exactly as they are.
+#: includes/workflows/triggers/class-trigger-cart-abandoned.php:54
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"We noticed you left some items in your cart. Your basket is still waiting for you:\n"
+"\n"
+"{cart_url}\n"
+"\n"
+"If you have any questions just reply to this email.\n"
+"\n"
+"Thanks,\n"
+"{site_name}"
+msgstr ""
+
+#: includes/workflows/triggers/class-trigger-cart-abandoned.php:72
+msgid "Only for carts of at least"
+msgstr ""
+
+#: includes/workflows/triggers/class-trigger-cart-abandoned.php:74
+msgid "The cart total, in your store currency. Leave empty to send this reminder for every abandoned cart."
+msgstr ""
